@@ -1,0 +1,17 @@
+# Secrets: never commit these
+.env
+
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Eclipse project metadata
+.project
+.pydevproject
