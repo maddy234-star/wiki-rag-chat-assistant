@@ -1,0 +1,10 @@
+# LLM providers
+anthropic>=0.40.0
+openai>=1.50.0
+
+# Chat UI
+gradio>=5.0
+
+# Wikipedia retrieval and HTTP
+requests>=2.31
+scikit-learn>=1.4
